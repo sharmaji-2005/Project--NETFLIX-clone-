@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix | Landing Page UI Design</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/4d31a39bb3.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo"><img src="logo.png"></a>
+        <ul class="navigation">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Latest</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+    </header>
+    <div class="banner">
+        <img src="bg.jpg" class="bg">
+        <div class="content">
+            <img src="name.png" class="movieTitle">
+            <h4>
+                <span>2020</span><span><i>12+</i></span><span>1hr 55min</span><span>Action</span>
+            </h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, dolore obcaecati. Similique architecto
+                fugiat asperiores laboriosam nisi possimus beatae. Rerum quisquam totam nemo distinctio provident
+                accusamus sapiente repudiandae quo iure?
+                Impedit quasi consequatur reprehenderit cupiditate id, ratione omnis dolor ut qui earum consequuntur
+                quibusdam! A iure ex inventore illo necessitatibus quae sed, eos, perspiciatis quas soluta eveniet quia!
+                Iure, sapiente?</p>
+            <div class="buttons">
+                <a href="#"><i class="fas fa-play"></i> Play</a>
+                <a href="#"><i class="fas fa-plus"></i> My List</a>
+            </div>
+        </div>
+        <a class="play" onclick="toggleVideo();"><img src="play.png"> Watch Trailer</a>
+    </div>
+    <div class="trailer">
+        <video src="Trailer.mp4" controls="true"></video>
+        <img src="close.png" class="close" onclick="toggleVideo()">
+    </div>
+    <script>
+        function toggleVideo(){
+            const trailer = document.querySelector(".trailer");
+            const video = document.querySelector("video")
+            trailer.classList.toggle("active")
+            video.currentTime = 0;
+            video.pause();
+        }
+    </script>
+</body>
+
+</html>
